@@ -1,0 +1,74 @@
+/* ================= HERO BACKGROUND ================= */
+
+.hero-grid-bg{
+    position:absolute;
+    inset:0;
+
+    background-image:
+        linear-gradient(rgba(255,255,255,.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.03) 1px, transparent 1px);
+
+    background-size:80px 80px;
+
+    mask-image:linear-gradient(to bottom,
+        rgba(0,0,0,.8),
+        transparent);
+
+    pointer-events:none;
+}
+
+.hero-glow-left{
+
+    position:absolute;
+
+    width:700px;
+    height:700px;
+
+    left:-250px;
+    top:-100px;
+
+    border-radius:50%;
+
+    background:#D6B25E;
+
+    opacity:.10;
+
+    filter:blur(180px);
+
+}
+
+.hero-glow-right{
+
+    position:absolute;
+
+    width:500px;
+    height:500px;
+
+    right:-180px;
+    top:250px;
+
+    border-radius:50%;
+
+    background:#5A7DFF;
+
+    opacity:.08;
+
+    filter:blur(160px);
+
+}
+
+.hero-noise{
+
+    position:absolute;
+
+    inset:0;
+
+    opacity:.025;
+
+    background-image:
+      radial-gradient(circle at 25% 25%, white 1px, transparent 1px);
+
+    background-size:18px 18px;
+
+    pointer-events:none;
+ }

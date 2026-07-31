@@ -1,0 +1,92 @@
+/* ===================================================
+   GLOBAL LAYOUT SYSTEM
+=================================================== */
+
+/* Main content wrapper */
+
+.page-wrapper{
+    width:100%;
+    overflow:hidden;
+}
+
+/* Shared container */
+
+.container{
+    width:min(var(--container), calc(100% - (var(--page-padding) * 2)));
+    margin-inline:auto;
+}
+
+/* Standard section */
+
+.section{
+    width:100%;
+    padding-block:var(--section-padding);
+}
+
+/* Section content */
+
+.section-content{
+    width:100%;
+}
+
+/* Two-column layout */
+
+.grid-2{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:var(--gap-lg);
+    align-items:center;
+}
+
+/* Three-column layout */
+
+.grid-3{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:var(--gap-md);
+}
+
+/* Four-column layout */
+
+.grid-4{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:var(--gap-md);
+}
+
+/* Generic flex helpers */
+
+.flex{
+    display:flex;
+}
+
+.flex-column{
+    display:flex;
+    flex-direction:column;
+}
+
+.flex-center{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.flex-between{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* Common spacing */
+
+.gap-sm{
+    gap:var(--gap-sm);
+}
+
+.gap-md{
+    gap:var(--gap-md);
+}
+
+.gap-lg{
+    gap:var(--gap-lg);
+}

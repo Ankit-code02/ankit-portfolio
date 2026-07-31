@@ -1,0 +1,82 @@
+
+/* ================= RIBBON ================= */
+
+.ribbon-section{
+
+    position:relative;
+
+    overflow:hidden;
+
+    margin-top:0;
+
+    border-top:1px solid rgba(255,255,255,.08);
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+
+    background:rgba(255,255,255,.02);
+
+}
+
+.ribbon-track{
+
+    display:flex;
+
+    width:max-content;
+
+    animation:ribbon 32s linear infinite;
+}
+
+@media (hover: hover) {
+    .ribbon-track:hover{
+        animation-play-state: paused;
+    }
+}
+
+.ribbon-item{
+
+    display:flex;
+
+    align-items:center;
+
+    gap: clamp(12px, 1.5vw, 18px);
+
+    padding: clamp(14px, 1.5vw, 20px)
+             clamp(20px, 3vw, 36px);
+
+    white-space:nowrap;
+
+    font-size: clamp(13px, 1vw, 15px);
+
+    font-weight:700;
+
+    letter-spacing:.18em;
+
+    color:#D6B25E;
+}
+
+.dot{
+
+    width:6px;
+
+    height:6px;
+
+    border-radius:50%;
+
+    background:#D6B25E;
+}
+
+@keyframes ribbon{
+
+    from{
+
+        transform:translateX(0);
+
+    }
+
+    to{
+
+        transform:translateX(-50%);
+
+    }
+
+}

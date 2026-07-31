@@ -1,0 +1,49 @@
+:root {
+
+    /* ================= COLORS ================= */
+
+    --background: #090909;
+    --surface: #171717;
+    --card: #222222;
+
+    --text-primary: #ffffff;
+    --text-secondary: #b3b3b3;
+
+    --gold: #e6c068;
+    --gold-hover: #ffd66b;
+
+    --glass: rgba(255,255,255,.03);
+    --glass-border: rgba(255,255,255,.08);
+
+    /* ================= RADIUS ================= */
+
+    --radius-sm: 12px;
+    --radius-md: 18px;
+    --radius-lg: 28px;
+    --radius-full: 9999px;
+
+    /* ================= CONTAINER ================= */
+
+    --container: 1180px;
+
+    /* ================= SPACING ================= */
+
+    --page-padding: clamp(16px,4vw,32px);
+
+    --section-padding: clamp(80px,10vw,140px);
+
+    --gap-xs: clamp(8px,1vw,12px);
+    --gap-sm: clamp(12px,1.5vw,18px);
+    --gap-md: clamp(20px,2vw,28px);
+    --gap-lg: clamp(32px,4vw,64px);
+
+    /* ================= TYPOGRAPHY ================= */
+
+    --fs-xs: clamp(.75rem,.8vw,.85rem);
+    --fs-sm: clamp(.9rem,1vw,1rem);
+    --fs-md: clamp(1rem,1.2vw,1.125rem);
+    --fs-lg: clamp(1.25rem,2vw,1.5rem);
+    --fs-xl: clamp(2rem,5vw,4rem);
+    --fs-hero: clamp(3rem,8vw,7rem);
+
+}

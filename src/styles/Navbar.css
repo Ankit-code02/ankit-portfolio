@@ -1,0 +1,253 @@
+.navbar-shell{
+
+    position:relative;
+
+    width: min(var(--container), calc(100% - (var(--page-padding) * 2)));
+
+    margin:0 auto;
+
+    height:74px;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    padding:0 34px;
+
+    border-radius:22px;
+
+    background:rgba(12,12,12,.78);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    backdrop-filter:blur(24px);
+
+    -webkit-backdrop-filter:blur(24px);
+
+    box-shadow:
+        0 10px 35px rgba(0,0,0,.28);
+
+    transition:all .35s ease;
+}
+
+.navbar-left{
+    display:flex;
+    align-items:center;
+    z-index:2;
+}
+
+.navbar-right{
+    display:flex;
+    align-items:center;
+    z-index:2;
+}
+
+.logo-circle{
+
+    width: clamp(42px, 4vw, 46px);
+    height: clamp(42px, 4vw, 46px);
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border:1px solid #D6B25E;
+
+    color:white;
+
+    font-weight:700;
+
+    text-decoration:none;
+
+    transition:.3s;
+}
+
+.logo-circle:hover{
+
+    background:#D6B25E;
+
+    color:#111;
+}
+
+.navbar-links{
+
+    position:absolute;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    display:flex;
+
+    align-items:center;
+
+    gap: clamp(16px, 2vw, 36px);
+
+    list-style:none;
+}
+
+.navbar-links a{
+
+    color:#d9d9d9;
+
+    text-decoration:none;
+
+    font-size: clamp(14px, 0.9vw, 15px);
+
+    font-weight:500;
+
+    transition:.3s;
+}
+
+.navbar-links a:hover{
+
+    color:#D6B25E;
+}
+
+.resume-button{
+
+    height:44px;
+
+    padding:0 20px;
+
+    border-radius:18px;
+
+    border:1px solid rgba(214,178,94,.5);
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    color:white;
+
+    text-decoration:none;
+
+    transition:.3s;
+}
+
+.resume-button:hover{
+
+    background:#D6B25E;
+
+    color:#111;
+}
+
+.mobile-menu{
+
+    display:none;
+}
+/* ===================================================
+   MOBILE NAVIGATION
+=================================================== */
+
+.mobile-nav{
+    position:fixed;
+    top:94px;
+
+    left:50%;
+    transform:translateX(-50%) translateY(-10px);
+
+    width:min(var(--container), calc(100% - (var(--page-padding) * 2)));
+
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+
+    padding:20px;
+
+    border-radius:20px;
+
+    background:rgba(12,12,12,.96);
+    border:1px solid rgba(255,255,255,.08);
+
+    backdrop-filter:blur(20px);
+    -webkit-backdrop-filter:blur(20px);
+
+    opacity:0;
+    visibility:hidden;
+
+    transition:
+        opacity .3s ease,
+        transform .3s ease,
+        visibility .3s ease;
+
+    z-index:9998;
+}
+
+.mobile-nav.open{
+    opacity:1;
+    visibility:visible;
+    transform:translateX(-50%) translateY(0);
+}
+
+.mobile-nav a{
+    color:var(--text-primary);
+    padding:12px 0;
+    font-size:var(--fs-md);
+    transition:.25s;
+}
+
+.mobile-nav a:hover{
+    color:var(--gold);
+}
+
+.mobile-resume{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+
+    height:48px;
+
+    margin-top:8px;
+
+    border-radius:14px;
+    border:1px solid rgba(214,178,94,.5);
+}
+/* ===================================================
+   RESPONSIVE NAVBAR
+=================================================== */
+
+@media (max-width: 920px){
+
+    .navbar-shell{
+        width:min(var(--container), calc(100% - (var(--page-padding) * 2)));
+        padding:0 20px;
+    }
+
+    .navbar-links{
+        display:none;
+    }
+
+    .resume-button{
+        display:none;
+    }
+
+    .mobile-menu{
+        display:flex;
+        align-items:center;
+        justify-content:center;
+
+        width:44px;
+        height:44px;
+
+        color:var(--text-primary);
+    }
+}
+
+@media (min-width: 921px){
+
+    .mobile-nav{
+        display:none;
+    }
+
+    .mobile-menu{
+        display:none;
+    }
+}

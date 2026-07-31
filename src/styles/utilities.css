@@ -1,0 +1,35 @@
+/* ================= GLASS ================= */
+
+.glass{
+    background:var(--glass);
+    border:1px solid var(--glass-border);
+    backdrop-filter:blur(16px);
+    -webkit-backdrop-filter:blur(16px);
+}
+
+/* ================= CONTAINER ================= */
+
+.container-custom{
+    width:min(var(--container),calc(100% - (var(--page-padding) * 2)));
+    margin-inline:auto;
+}
+
+/* ================= SECTION ================= */
+
+.section{
+    padding-block:var(--section-padding);
+}
+
+/* ================= FLEX HELPERS ================= */
+
+.flex-center{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.flex-between{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}

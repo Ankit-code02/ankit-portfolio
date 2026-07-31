@@ -1,0 +1,75 @@
+/* ================= FEATURED PROJECTS ================= */
+
+.featured-project-card{
+    width:100%;
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:24px;
+    padding:28px;
+    background:rgba(255,255,255,.03);
+    backdrop-filter:blur(18px);
+
+}
+
+.featured-header{
+    margin-bottom:24px;
+}
+
+.featured-header span{
+    color:#D6B25E;
+    font-size:13px;
+    font-weight:700;
+    letter-spacing:.22em;
+}
+
+.project-item{
+    padding:22px;
+    border-radius:18px;
+    margin-bottom:18px;
+    border:1px solid rgba(255,255,255,.06);
+    transition:.35s ease;
+}
+
+.project-item:last-child{
+    margin-bottom:0;
+}
+
+.project-item:hover{
+    transform:translateY(-6px);
+    border-color:#D6B25E;
+    background:rgba(255,255,255,.04);
+}
+
+.project-item.featured{
+    border-color:#D6B25E;
+    background:linear-gradient(
+        135deg,
+        rgba(214,178,94,.12),
+        rgba(255,255,255,.03)
+    );
+}
+
+.project-content h4{
+    font-size:24px;
+    margin-bottom:10px;
+}
+
+.project-content p{
+    color:#bcbcbc;
+    line-height:1.6;
+}
+
+.project-links{
+    display:flex;
+    gap:18px;
+    margin-top:18px;
+}
+
+.project-links a{
+    text-decoration:none;
+    color:#D6B25E;
+    font-weight:600;
+}
+
+.project-links a:hover{
+    text-decoration:underline;
+}

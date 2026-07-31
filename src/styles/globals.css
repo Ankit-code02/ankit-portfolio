@@ -1,0 +1,81 @@
+/* ================= RESET ================= */
+
+*,
+*::before,
+*::after{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* ================= ROOT ================= */
+
+html{
+    scroll-behavior:smooth;
+    font-size:16px;
+}
+
+html,
+body,
+#root{
+    width:100%;
+    min-height:100%;
+    overflow-x:hidden;
+}
+
+/* ================= BODY ================= */
+
+body{
+    background:var(--background);
+    color:var(--text-primary);
+    font-family:"Inter",sans-serif;
+    overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+    text-rendering:optimizeLegibility;
+}
+
+/* ================= GLOBAL ELEMENTS ================= */
+
+img{
+    display:block;
+    max-width:100%;
+    height:auto;
+}
+section{
+    width:100%;
+    max-width:100%;
+}
+
+img,
+video,
+canvas,
+svg{
+    max-width:100%;
+}
+svg{
+    display:block;
+}
+
+button{
+    font:inherit;
+    border:none;
+    background:none;
+    cursor:pointer;
+}
+
+input,
+textarea,
+select{
+    font:inherit;
+}
+
+a{
+    color:inherit;
+    text-decoration:none;
+}
+
+ul,
+ol{
+    list-style:none;
+}
