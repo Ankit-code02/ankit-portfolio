@@ -1,4 +1,4 @@
-import "../../styles/SectionDivider.css";
+import "../../styles/section-divider.css";
 
 interface SectionDividerProps {
     title: string;
