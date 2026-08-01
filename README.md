@@ -105,7 +105,6 @@ npm run preview
 ## Featured Projects
 
 - MediSlot
-- SocietyOS (Coming Soon)
 
 ---
 
