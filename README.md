@@ -121,7 +121,7 @@ npm run preview
 
 ## Contact
 
-GitHub: Coming Soon
+GitHub: https://github.com/Ankit-code02
 
 LinkedIn: Coming Soon
 
