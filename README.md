@@ -123,9 +123,9 @@ npm run preview
 
 GitHub: https://github.com/Ankit-code02
 
-LinkedIn: Coming Soon
+LinkedIn: https://www.linkedin.com/in/ankit0209/
 
-Email: Coming Soon
+Email: ankit02098@gmail.com
 
 ---
 
