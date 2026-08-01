@@ -66,7 +66,7 @@ export default function Hero() {
 
           </a>
 
-          <a href="/resume.pdf" className="secondary-btn">
+          <a href="/Ankit_Maurya_Resume.pdf" className="secondary-btn">
 
             Download Resume
 

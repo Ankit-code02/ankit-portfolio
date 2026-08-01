@@ -49,7 +49,7 @@ export default function Navbar() {
 
           {/* RIGHT */}
           <div className="navbar-right">
-            <a href="#" className="resume-button">
+            <a href="/Ankit_Maurya_Resume.pdf" className="resume-button">
               Resume
               <ArrowUpRight size={17} />
             </a>
@@ -74,7 +74,7 @@ export default function Navbar() {
             ))}
 
             <a
-                href="#"
+                href="/Ankit_Maurya_Resume.pdf"
                 className="mobile-resume"
                 onClick={() => setMobileOpen(false)}
             >

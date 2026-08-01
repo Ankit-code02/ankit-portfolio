@@ -11,7 +11,7 @@ export const socialLinks = [
     },
     {
         label: "Resume",
-        href: "/resume.pdf",
-        external: true,
+        href: "/Ankit_Maurya_Resume.pdf",
+        external: false,
     },
 ];
